@@ -1,0 +1,1 @@
+Beat Feet respects your privacy. It does not collect or share any information about you or your device. You can view the full source code of Beat Feet at https://github.com/beat-feet/beat-feet
